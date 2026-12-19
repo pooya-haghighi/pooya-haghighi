@@ -1,16 +1,15 @@
-## Hi there 👋
+# سلام، من پویا حقیقی‌ام 👋
 
-<!--
-**pooya-haghighi/pooya-haghighi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ابزار و اتوماسیون هوش مصنوعی برای کسب‌وکارهای فارسی‌زبان می‌سازم؛ از پاسخ‌گویی و ثبت‌نام خودکار تا ابزارهای کاربردی فارسی برای فروش و پیگیری مشتری.
 
-Here are some ideas to get you started:
+Hi, I'm Pooya Haghighi. I build Persian AI tools and business automation — from automated replies and registration to practical Persian utilities for sales and customer follow-up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## پروژه‌ها / Projects
+- **[persian-business-ai-toolkit](https://github.com/pooya-haghighi/persian-business-ai-toolkit)** — نرمال‌سازی متن فارسی، اعتبارسنجی موبایل ایران و قالب‌بندی تومان، با تست خودکار
+
+## تمرکز من / Focus
+- اتوماسیون هوش مصنوعی برای آموزشگاه‌ها و کلینیک‌ها
+- ابزارهای فارسی برای کسب‌وکار
+- تولید محتوای آموزشی
+
+📍 اصفهان، ایران · 🌐 [haghighi-esf.ir](https://haghighi-esf.ir)
